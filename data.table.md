@@ -72,6 +72,15 @@ The basics of working with data.tables are:
 
 ```dt[,{tmp1=mean(mpg); tmp2=mean(abs(mpg-tmp1)); tmp3=round(tmp2, 2)}, by=cyl]```- only the last expression in curly brackets is in output
 
+## Shift columns
+
+```r
+dt <- data.table(mtcars)[,.(mpg, cyl)]
+dt[,mpg_lag1:=shift(mpg, 1)]
+dt[,mpg_forward1:=shift(mpg, 1, type='lead')]
+head(dt)
+```
+
 ## Import data
 
 If data are available as comma separated text files (.csv), the `data.table` package is typically the fastest option:
