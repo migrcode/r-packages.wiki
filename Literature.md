@@ -13,10 +13,6 @@
 * [R Diagnostics](https://support.rstudio.com/hc/en-us/articles/205753617-Code-Diagnostics)
 * [Measuring function execution time in R](https://stackoverflow.com/questions/6262203/measuring-function-execution-time-in-r)
 
-## Forecasting
-
-* [Prophet package](https://facebook.github.io/prophet/docs/quick_start.html#r-api) — released by facebook's Core Data Scientist Team
-
 ## Datasets
 
 * [Kaggle](https://www.kaggle.com/datasets) — Large collection of datasets.
