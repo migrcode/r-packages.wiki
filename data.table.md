@@ -72,7 +72,7 @@ The basics of working with data.tables are:
 
 ```dt[,{tmp1=mean(mpg); tmp2=mean(abs(mpg-tmp1)); tmp3=round(tmp2, 2)}, by=cyl]```- only the last expression in curly brackets is in output
 
-## Shift columns
+## Shift vectors
 
 ```r
 dt <- data.table(mtcars)[,.(mpg, cyl)]
