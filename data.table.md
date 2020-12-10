@@ -74,17 +74,16 @@ The basics of working with data.tables are:
 
 If data are available as comma separated text files (.csv), the `data.table` package is typically the fastest option:
 
-```
+```r
 library(data.table)
 
 df <- fread(file.csv, sep = ";", dec = ".", data.table = TRUE, showProgress = TRUE)
 ```
-
 ## Export data
 
 My method of choice is fwrite from the `data.table` package.
 
-```
+```r
 library(data.table)
 
 fwrite(df, mypath, sep = ";", dec = ".", showProgress = TRUE, 
