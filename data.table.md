@@ -20,6 +20,13 @@ The basics of working with data.tables are:
 
 `dt[a>5,]` – subset rows based on values in one or more columns
 
+`DT[V1 == 1 & V4 == "A"]` – filter rows using multiple conditions
+
+`DT[V4 %chin% c("A", "C")]` – fast %in% for character
+
+`DT[V4 %like% "^B"]`
+`DT[V2 %between% c(3, 5)]`
+
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 
 ## Manipulate colums with j
