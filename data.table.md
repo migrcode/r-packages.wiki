@@ -24,8 +24,9 @@ The basics of working with data.tables are:
 
 `DT[V4 %chin% c("A", "C")]` – fast %in% for character
 
-`DT[V4 %like% "^B"]`
-`DT[V2 %between% c(3, 5)]`
+`DT[V4 %like% "^B"]` – regular expressions
+
+`DT[V2 %between% c(3, 5)]` – between
 
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 
