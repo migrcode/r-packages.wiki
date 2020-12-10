@@ -6,6 +6,10 @@
 * [dplyr](dplyr)
 * [purrr](purrr)
 
+## Literature
+
+* [Literature](Literature)
+
 ## RStudio
 
 * [RStudio](RStudio)
