@@ -19,3 +19,4 @@
 * [Read a file from the most recent folder in a directory](Read-a-file-from-the-most-recent-folder-in-a-directory)
 * [Perfect script layout](Perfect-script-layout)
 * [Perfect folder structure](Perfect-folder-structure)
+* [Shiny single file](Shiny-single-file)
