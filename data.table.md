@@ -72,4 +72,14 @@ The basics of working with data.tables are:
 
 ---
 
+## Import data
+
+If data are available as comma separated text files (.csv), the `data.table` package is typically the fastest option:
+
+```
+library(data.table)
+
+df <- fread(file.csv, sep = ";", dec = ".", data.table = TRUE, showProgress = TRUE)
+```
+
 Many parts were extracted from a [cheat sheet](https://raw.githubusercontent.com/rstudio/cheatsheets/master/datatable.pdf) by Erik Petrovski ([CC BY SA](https://creativecommons.org/licenses/by-sa/4.0/), www.petrovski.dk)
