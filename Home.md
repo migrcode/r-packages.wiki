@@ -1,1 +1,3 @@
-Welcome to the r wiki!
+# Table of Contents
+
+* [data.table](data.table)
