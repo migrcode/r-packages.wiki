@@ -30,6 +30,8 @@ The basics of working with data.tables are:
 
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 
+(see also: [data.table vs. dplyr](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) )
+
 ## Manipulate colums with j
 
 `dt[, c(2)]` – extract columns by number or drop columns with "-"
