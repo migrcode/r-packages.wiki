@@ -9,6 +9,7 @@
 ## Literature
 
 * [Literature](Literature)
+* [List of favorite packages](List-of-favorite-packages)
 
 ## RStudio
 
