@@ -2,7 +2,10 @@ I wrote a script which purpose is to look for the most recent folder within a di
 
 Every week, a subfolder within this directory is created whereas the current date is used as a label:
 
-![](directory.png)
+* 2020-05-18
+* 2020-05-25
+* 2020-06-01
+* ...
 
 The script uses the `file.info()` and `list.files()` functions from base R to list files within a directory and retreive information from these files (creation time, modification time, ...). The `lubridate` package is used to extract and compare the calender weeks. A simple if-else condition is used to decide which file should be loaded and to give the user a brief feedback. 
 
