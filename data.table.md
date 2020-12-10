@@ -81,6 +81,8 @@ dt[,mpg_forward1:=shift(mpg, 1, type='lead')]
 head(dt)
 ```
 
+(from http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/)
+
 ## Import data
 
 If data are available as comma separated text files (.csv), the `data.table` package is typically the fastest option:
