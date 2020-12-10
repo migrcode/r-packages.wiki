@@ -70,8 +70,6 @@ The basics of working with data.tables are:
 
 ```dt <- data.table(mtcars)[, `:=` (v1 = disp/cyl, v2 = hp/drat)]```
 
----
-
 ## Import data
 
 If data are available as comma separated text files (.csv), the `data.table` package is typically the fastest option:
@@ -80,6 +78,16 @@ If data are available as comma separated text files (.csv), the `data.table` pac
 library(data.table)
 
 df <- fread(file.csv, sep = ";", dec = ".", data.table = TRUE, showProgress = TRUE)
+```
+
+## Export data
+
+My method of choice is fwrite from the `data.table` package.
+
+```
+library(data.table)
+
+fwrite(df, mypath, sep = ";", dec = ".", showProgress = TRUE, 
 ```
 
 Many parts were extracted from a [cheat sheet](https://raw.githubusercontent.com/rstudio/cheatsheets/master/datatable.pdf) by Erik Petrovski ([CC BY SA](https://creativecommons.org/licenses/by-sa/4.0/), www.petrovski.dk)
