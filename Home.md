@@ -4,6 +4,7 @@
 
 * [data.table](data.table)
 * [dplyr](dplyr)
+* [purrr](purrr)
 
 ## RStudio
 
