@@ -34,6 +34,16 @@ The basics of working with data.tables are:
 
 (see also: [data.table vs. dplyr](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) )
 
+## ifelse / fcase / case_when
+
+```
+x = 1:10
+    fcase(
+    x < 5L, 1L,
+    x > 5L, 3L
+    )
+```
+
 ## Manipulate colums with j
 
 `dt[, c(2)]` – extract columns by number or drop columns with "-"
