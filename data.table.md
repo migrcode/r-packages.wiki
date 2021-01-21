@@ -62,6 +62,11 @@ The basics of working with data.tables are:
 
 `setnames(dt, c("a", "b"), c("x","y"))` – rename columns
 
+## Subset columns
+
+`dt[, list(col1)]` or `dt[, .(col1)]` or `dt[, col1]` if output should be a vector instead of a data table
+`mydt <- dt[, .(col_new = col_old)]` to select a column and rename it on the fly
+
 ## Inner join
 
 `dt_a[dt_b, on = .(b = y)]` – join data.tables on rows with equal values
