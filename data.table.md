@@ -22,6 +22,8 @@ The basics of working with data.tables are:
 
 `DT[V1 == 1 & V4 == "A"]` – filter rows using multiple conditions
 
+`DT["a", on="x"]` even faster filtering using binary search
+
 `DT[V4 %chin% c("A", "C")]` – fast %in% for character
 
 `DT[V4 %like% "^B"]` – regular expressions
@@ -69,6 +71,8 @@ The basics of working with data.tables are:
 `mydt <- dt[, .(col_new = col_old)]` to select a column and rename it on the fly
 
 `dt[, !c("col1","col2")]`to exclude columns 1 and 2 from the data table
+
+`DT[!2:4]` or `DT[-(2:4)]` to exclude columns 2-4
 
 ## Inner join
 
