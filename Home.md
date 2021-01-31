@@ -22,3 +22,4 @@
 * [Perfect script layout](Perfect-script-layout)
 * [Perfect folder structure](Perfect-folder-structure)
 * [Shiny single file](Shiny-single-file)
+* [R-Markdown Report Template](rmarkdown-report-template)
