@@ -1,6 +1,6 @@
 A minimalistic template using github's primer CSS and some custom css on top.
 
-
+style.css:
 ```css
 @import "https://unpkg.com/@primer/css/dist/primer.css"; 
 
@@ -70,5 +70,40 @@ h3 {
 	margin-top:30px;
 	padding-bottom:10px;
 }
+
+```
+
+test.Rmd:
+
+```r
+---
+title: "Fancy Report"
+date: "2021/02/01"
+output:
+  html_document:
+    css: style.css
+---
+
+
+
+## This is my upper headline
+
+### This is my lower headline
+
+This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+
+When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:
+
+```{r cars}
+summary(cars)
+```
+You can also embed plots, for example:
+
+```{r pressure, echo=FALSE}
+plot(pressure)
+```
+
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+
 
 ```
