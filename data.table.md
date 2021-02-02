@@ -50,6 +50,16 @@ airquality <-
                                                 Month)]
 ```
 
+```r 
+airquality <-
+  data.table(airquality)[, NextMonth := fcase(
+  Wind > 8 & Temp > 70, "A",
+  Wind <= 8 & Temp <= 70, "B",
+  Wind > 8 & Temp <= 70, "C",
+  Wind <= 8 & Temp > 70, "D"
+)]
+```
+
 ## Manipulate colums with j
 
 `dt[, c(2)]` – extract columns by number or drop columns with "-"
