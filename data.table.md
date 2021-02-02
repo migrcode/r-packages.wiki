@@ -36,14 +36,14 @@ The basics of working with data.tables are:
 
 ## fcase / fifelse
 
-```
+```r
 airquality <- 
   data.table(airquality)[, NextMonth := fcase(Month == 5, 
                                               Month + 1, 
                                               default = NA)]
 ```
 
-```
+```r
 airquality <- 
   data.table(airquality)[, NextMonth := fifelse(Month == 5,
                                                 Month + 1,
