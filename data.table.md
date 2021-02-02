@@ -52,7 +52,7 @@ airquality <-
 
 ```r 
 airquality <-
-  data.table(airquality)[, NextMonth := fcase(
+  data.table(airquality)[, Category := fcase(
   Wind > 8 & Temp > 70, "A",
   Wind <= 8 & Temp <= 70, "B",
   Wind > 8 & Temp <= 70, "C",
