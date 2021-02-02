@@ -37,6 +37,13 @@ The basics of working with data.tables are:
 ## ifelse / fcase / case_when
 
 ```
+airquality <- 
+  data.table(airquality)[, NextMonth := fcase(Month == 5, 
+                                              Month + 1, 
+                                              default = NA)]
+```
+
+```
 x = 1:10
     fcase(
     x < 5L, 1L,
