@@ -12,7 +12,7 @@ The basics of working with data.tables are:
 
 ## Create a data.table
 
-`setDT(df)` converts a data frame or a list to a data.table
+`r setDT(df)` converts a data frame or a list to a data.table
 
 ## Subset rows using i
 
