@@ -43,6 +43,13 @@ airquality <-
                                               default = NA)]
 ```
 
+```
+airquality <- 
+  data.table(airquality)[, NextMonth := fifelse(Month == 5,
+                                                Month + 1,
+                                                Month)]
+```
+
 ## Manipulate colums with j
 
 `dt[, c(2)]` – extract columns by number or drop columns with "-"
