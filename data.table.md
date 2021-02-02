@@ -43,14 +43,6 @@ airquality <-
                                               default = NA)]
 ```
 
-```
-x = 1:10
-    fcase(
-    x < 5L, 1L,
-    x > 5L, 3L
-    )
-```
-
 ## Manipulate colums with j
 
 `dt[, c(2)]` – extract columns by number or drop columns with "-"
