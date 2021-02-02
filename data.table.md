@@ -34,7 +34,7 @@ The basics of working with data.tables are:
 
 (see also: [data.table vs. dplyr](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) )
 
-## fcase / fifelse / case_when
+## fcase / fifelse
 
 ```
 airquality <- 
