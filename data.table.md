@@ -94,11 +94,13 @@ airquality <-
 
 `dt_a[dt_b, on = .(b = y)]` – join data.tables on rows with equal values
 
-## Manipulate columns
+## Mutate columns
 
 ```dt <- data.table(mtcars)[, `:=` (v1 = disp/cyl, v2 = hp/drat)]```
 
 ```dt[,{tmp1=mean(mpg); tmp2=mean(abs(mpg-tmp1)); tmp3=round(tmp2, 2)}, by=cyl]```- only the last expression in curly brackets is in output
+
+```dt[, col2 := ifelse(col1 %like% "X", TRUE, FALSE)]```
 
 ## Chaining
 
