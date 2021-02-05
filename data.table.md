@@ -104,6 +104,8 @@ airquality <-
 
 ```dt[, .N ,by = mygroup][]```
 
+```dt[, .N ,by = mygroup][order(-N)][]``` sort descending
+
 ## Inner join
 
 `dt_a[dt_b, on = .(b = y)]` – join data.tables on rows with equal values
