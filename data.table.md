@@ -100,6 +100,10 @@ airquality <-
 
 `DT[!2:4]` or `DT[-(2:4)]` to exclude columns 2-4
 
+## Frequency table
+
+```dt[, .N ,by = mygroup][]```
+
 ## Inner join
 
 `dt_a[dt_b, on = .(b = y)]` – join data.tables on rows with equal values
