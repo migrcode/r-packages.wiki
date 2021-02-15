@@ -24,3 +24,4 @@
 * [Shiny single file](Shiny-single-file)
 * [R-Markdown Report Template](rmarkdown-report-template)
 * [RStudio Themes](rstudio-themes)
+* [Working with very large data in R](working-with-very-large-data-in-R)
