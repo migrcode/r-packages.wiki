@@ -56,6 +56,9 @@ DT[V4 %like% "^B"]
 # Between
 DT[V2 %between% c(3, 5)]
 
+# Set data.table unique
+unique(dt)
+
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 ```
 
@@ -84,6 +87,18 @@ dt[, !c("col1","col2")]
 DT[!2:4]
 ```
 
+## Compute or do in `j`
+
+```r
+# Calculate the sum of column a 
+dt[, .(x = sum(a))]
+
+# Create a new column based on summarized values of a row
+# and using the reference method (no <- required)
+dt[, x := sum(a)]
+
+(Functions: `mean()`, `median()`, `max()`, ...)
+```
 
 
 
@@ -117,11 +132,7 @@ airquality <-
 
 
 
-## Summarize
 
-`dt[, .(x = sum(a))]` – create a data.table with new columns based on summarized values of rows. 
-
-(Functions: `mean()`, `median()`, `max()`, ...)
 
 ## Convert
 
