@@ -19,7 +19,36 @@
 
 # 2. Operations
 
-## Subset rows
+## Subset rows using `i`
+
+```r
+# Based on row numbers
+dt[1:2,]
+
+# Based on values in one or more columns
+dt[a>5,]
+
+# Using multiple conditions
+DT[V1 == 1 & V4 == "A"]
+
+# Fast filtering using binary search method
+DT["a", on="x"]
+
+# Fast %in% for characters
+DT[V4 %chin% c("A", "C")]
+
+# Regular expressions (regex)
+DT[V4 %like% "^B"]
+
+# Between
+DT[V2 %between% c(3, 5)]
+
+(Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
+
+```
+
+
+
 
 
 
@@ -29,21 +58,7 @@
 
 ## Subset rows using i
 
-`dt[1:2,]` – subset rows based on row numbers
 
-`dt[a>5,]` – subset rows based on values in one or more columns
-
-`DT[V1 == 1 & V4 == "A"]` – filter rows using multiple conditions
-
-`DT["a", on="x"]` even faster filtering using binary search
-
-`DT[V4 %chin% c("A", "C")]` – fast %in% for character
-
-`DT[V4 %like% "^B"]` – regular expressions
-
-`DT[V2 %between% c(3, 5)]` – between
-
-(Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 
 (see also: [data.table vs. dplyr](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) )
 
