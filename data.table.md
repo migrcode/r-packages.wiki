@@ -148,7 +148,7 @@ dt[, x := .N, by = y][]
 
 ```r
 # Inner join
-merge(X, Y, all = FALSE)
+merge(X, Y, all = FALSE, by.x = "x1", by.y = "y1")
 
 # Left outer join
 merge(X, Y, all.x = TRUE)
