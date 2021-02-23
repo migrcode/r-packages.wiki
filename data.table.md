@@ -63,6 +63,9 @@ unique(dt)
 # leave out the "N" to really extract unique rows
 uniqueN(dt, by = c("a", "b")) 
 
+# Sort dt first by x in asc order, then by y in desc order
+dt[order(x, -y)]
+
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 ```
 
@@ -183,7 +186,18 @@ airquality <-
                                                 Month + 1,
                                                 Month)]
 ```
+### Chaining
 
+```r
+# Chaining horizontally
+dt[ ... ][ ... ]
+
+# Chaining vertically
+dt[ ...
+   ][ ...
+     ][ ...
+       ]
+```
 
 
 
