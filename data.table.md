@@ -144,6 +144,22 @@ dt[, x := .N, by = y][]
 
 # 3. Advanced Operations
 
+## Join operations
+
+```r
+# Inner join
+merge(X, Y, all = FALSE)
+
+# Left outer join
+merge(X, Y, all.x = TRUE)
+
+# Right outer join
+merge(X, Y, all.y = TRUE)
+
+# Full outer join
+merge(X, Y, all = TRUE)
+```
+
 ## fcase / fifelse
 
 ```r
@@ -181,9 +197,7 @@ airquality <-
 
 ```dt[, .N ,by = mygroup][order(-N)][]``` sort descending
 
-## Inner join
 
-`dt_a[dt_b, on = .(b = y)]` – join data.tables on rows with equal values
 
 ## Mutate columns
 
