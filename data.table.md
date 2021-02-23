@@ -8,6 +8,8 @@
 
 ### Why is data.table extremely fast?
 
+A major reason is that changes are done in place rather than having to recreate / copy objects.
+
 ### Basic usage
 
 **dt[i, j, by]**
