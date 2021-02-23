@@ -1,14 +1,25 @@
-# Data transformation with data.table
+# 1. Basics
 
-The `data.table` package is an extremely fast and memory efficient package for transforming data in R.
+### What is the data.table package?
 
-The basics of working with data.tables are:
+* The data.table package is an extension of the data.frame package.
+* The `data.table` package is an extremely fast and memory efficient package for transforming data in R.
+* It has a fast file reader, is very fast when it comes to adding/updating/deleting columns
+
+### Why is data.table extremely fast?
+
+xxx
+
+### Basic usage
 
 **dt[i, j, by]**
 * Take data.table **dt**, 
 * subset rows using **i** and
 * manipulate columns with **j**, 
 * grouped according to **by**.
+
+
+# X
 
 ## Create a data.table
 
