@@ -2,7 +2,7 @@
 
 ### What is the data.table package?
 
-* The data.table package is an extension of the data.frame package.
+* The `data.table` package is an extension of the data.frame package.
 * The `data.table` package is an extremely fast and memory efficient package for transforming data in R.
 * It has a fast file reader, is very fast when it comes to adding/updating/deleting columns
 
@@ -18,6 +18,19 @@
 
 
 # 2. Operations
+
+## Create a data.table
+
+```r
+# Convert a data frame or a list to a data.table
+setDT(df)
+
+# Convert to a data table (this will copy the object)
+mydata <- as.data.table(mydata)
+
+```
+Use `setDT()` when working with very large data sets that are heavy on RAM as each object is modified in place, conserving memory. As in R, data is stored in memory, you will at some point run out of memory if your data is copied several times. The data.table package tries to avoid that while being memory efficient and modifying data in place. Hence, `setDT()` is the more preferable option. See also [this post](https://stackoverflow.com/questions/41917887/when-should-i-use-setdt-instead-of-data-table-to-create-a-data-table) on stackoverflow.
+
 
 ## Subset rows using `i`
 
@@ -52,9 +65,6 @@ DT[V2 %between% c(3, 5)]
 
 
 
-## Create a data.table
-
-`setDT(df)` converts a data frame or a list to a data.table
 
 ## Subset rows using i
 
