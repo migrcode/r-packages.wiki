@@ -121,6 +121,10 @@ dt[, x := sum(a)]
 # Adding several columns using the reference method
 dt[, ':=' (v1 = sqrt(v1), v2 = v2^2)]
 
+# Only the last expression in the curly brackets is in the output,
+# the rest is just generated temporarily
+dt[, {tmp1 = mean(mpg); tmp2 = mean(abs(mpg-tmp1)); tmp3 = round(tmp2, 2)}, by = cyl]
+
 (Functions: `mean()`, `median()`, `max()`, ...)
 ```
 
@@ -199,31 +203,6 @@ dt[ ...
        ]
 ```
 
-
-
-
-
-
-
-## Frequency table
-
-```dt[, .N ,by = mygroup][]```
-
-```dt[, .N ,by = mygroup][order(-N)][]``` sort descending
-
-
-
-## Mutate columns
-
-```dt <- data.table(mtcars)[, `:=` (v1 = disp/cyl, v2 = hp/drat)]```
-
-```dt[,{tmp1=mean(mpg); tmp2=mean(abs(mpg-tmp1)); tmp3=round(tmp2, 2)}, by=cyl]```- only the last expression in curly brackets is in output
-
-```dt[, col2 := ifelse(col1 %like% "X", TRUE, FALSE)]```
-
-## Chaining
-
-`ans <- flights[carrier == "AA", .N, by = .(origin, dest)][order(origin, -dest)]` chaining expressions
 
 ## Shift vectors
 
