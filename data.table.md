@@ -97,6 +97,12 @@ DT[!2:4]
 
 # Replace rowvalues based on a condition
 dt[x < 2, x := 0L]
+
+# Convert the type of a column
+dt[, b := as.integer(b)]
+
+# Rename collumns
+setnames(dt, c("a", "b"), c("x","y"))
 ```
 
 ## Compute or do in `j`
@@ -115,6 +121,26 @@ dt[, ':=' (v1 = sqrt(v1), v2 = v2^2)]
 (Functions: `mean()`, `median()`, `max()`, ...)
 ```
 
+## Group according to `by`
+
+```r
+# Simple summarizing and grouping
+dt[, .(mysum = sum(x)), by = "y"]
+
+# Group rows by values in specific columns
+dt[,j, by = .(a)]
+
+# Group and sort rows by values in specific columns
+dt[,j, keyby = .(a)]
+
+# Count number of observations in each group
+dt[, .N, by = x]
+
+# Count number of observations for each group,
+# and add a column for that
+dt[, x := .N, by = y][]
+
+```
 
 # 3. Advanced Operations
 
@@ -145,22 +171,7 @@ airquality <-
 
 
 
-## Convert
 
-`dt[, b := as.integer(b)]` – convert the type of a column
-
-## Group according to by
-
-`dt[,j, by = .(a)]` – group rows by values in specific columns
-
-`dt[,j, keyby = .(a)]` – group and sort rows by values in specific columns
-
-## Unique rows
-
-
-## Rename columns
-
-`setnames(dt, c("a", "b"), c("x","y"))` – rename columns
 
 
 
@@ -196,6 +207,8 @@ head(dt)
 ```
 
 (from http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/)
+
+# 5. Import and export data
 
 ## Import data
 
