@@ -217,6 +217,27 @@ funion(x, y, all=TRUE)      # union all
 fsetequal(x, y)             # setequal
 ```
 
+## Set by reference
+
+```r
+# Set names by name
+setnames(dt, "old", "new")
+setnames(dt, c("old1","old2"), c("new1", "new2"))
+
+# Set names by position
+setnames(dt, 3, "C")
+setnames(dt, 3:4, c("new1", "new2"))
+
+# Replace all
+setnames(dt, c("a","b","c")) 
+
+# Rearranging the rows of a data.table. By a asc, by b desc
+setorder(dt, a, -b)
+
+# Rearranging the columns of a data.table
+setcolorder(dt, c("C", "A", "B"))
+```
+
 ## Shift vectors
 
 ```r
