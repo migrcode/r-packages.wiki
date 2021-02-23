@@ -82,20 +82,31 @@ mydt <- dt[, .(col_new = col_old)]
 
 # Exclude columns from the data.table (per name)
 dt[, !c("col1","col2")]
+dt[, col1 := NULL]
+
+# Exclude columns using a vector of names
+mycols <- c("x", "y")
+dt[, (mycols) := NULL]
 
 # Exclude columns from the data.table (per ID)
 DT[!2:4]
+
+# Replace rowvalues based on a condition
+dt[x < 2, x := 0L]
 ```
 
 ## Compute or do in `j`
 
 ```r
-# Calculate the sum of column a 
+# Calculate the sum of column a, returning a vector
 dt[, .(x = sum(a))]
 
-# Create a new column based on summarized values of a row
-# and using the reference method (no <- required)
+# Returning a data.table based on the sum of a,
+# using the reference method (no <- required)
 dt[, x := sum(a)]
+
+# Adding several columns using the reference method
+dt[, ':=' (v1 = sqrt(v1), v2 = v2^2)]
 
 (Functions: `mean()`, `median()`, `max()`, ...)
 ```
