@@ -8,8 +8,6 @@
 
 ### Why is data.table extremely fast?
 
-xxx
-
 ### Basic usage
 
 **dt[i, j, by]**
@@ -19,7 +17,11 @@ xxx
 * grouped according to **by**.
 
 
-# X
+# 2. Operations
+
+## Subset rows
+
+
 
 ## Create a data.table
 
