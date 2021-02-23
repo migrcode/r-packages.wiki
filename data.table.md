@@ -17,7 +17,7 @@
 * grouped according to **by**.
 
 
-# 2. Operations
+# 2. Basic Operations
 
 ## Create a data.table
 
@@ -58,6 +58,10 @@ DT[V2 %between% c(3, 5)]
 
 # Set data.table unique
 unique(dt)
+
+# Count the number of unique rows based on columns specified in "by",
+# leave out the "N" to really extract unique rows
+uniqueN(dt, by = c("a", "b")) 
 
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 ```
@@ -112,26 +116,17 @@ dt[, ':=' (v1 = sqrt(v1), v2 = v2^2)]
 ```
 
 
-
-
+# 3. Advanced Operations
 
 ## fcase / fifelse
 
 ```r
+# fcase
 airquality <- 
   data.table(airquality)[, NextMonth := fcase(Month == 5, 
                                               Month + 1, 
                                               default = NA)]
-```
-
-```r
-airquality <- 
-  data.table(airquality)[, NextMonth := fifelse(Month == 5,
-                                                Month + 1,
-                                                Month)]
-```
-
-```r 
+# fcase
 airquality <-
   data.table(airquality)[, Category := fcase(
   Wind > 8 & Temp > 70, "A",
@@ -139,8 +134,13 @@ airquality <-
   Wind > 8 & Temp <= 70, "C",
   Wind <= 8 & Temp > 70, "D"
 )]
-```
 
+# fifelse
+airquality <- 
+  data.table(airquality)[, NextMonth := fifelse(Month == 5,
+                                                Month + 1,
+                                                Month)]
+```
 
 
 
@@ -157,7 +157,6 @@ airquality <-
 
 ## Unique rows
 
-`uniqueN(dt, by = c("a", "b"))` – count the number of unique rows based on columns specified in "by". leave out the "N" to really extract unique rows
 
 ## Rename columns
 
