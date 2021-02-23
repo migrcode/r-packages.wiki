@@ -4,7 +4,7 @@
 
 * The `data.table` package is an extension of the data.frame package.
 * The `data.table` package is an extremely fast and memory efficient package for transforming data in R.
-* It has a fast file reader, is very fast when it comes to adding/updating/deleting columns
+* It has a fast file reader, is very fast when it comes to adding/updating/deleting columns.
 
 ### Why is data.table extremely fast?
 
@@ -57,20 +57,37 @@ DT[V4 %like% "^B"]
 DT[V2 %between% c(3, 5)]
 
 (Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
+```
 
+## Manipulate colums with `j`
+
+```r
+# Extract columns by number
+dt[, c(2)]
+
+# Extract columns by name
+dt[, .(b,c)]
+
+# Subset columns
+dt[, .(col1)]
+
+# Subset columns (output is vector)
+dt[, col1]
+
+# Subset column and rename it on-the-fly
+mydt <- dt[, .(col_new = col_old)]
+
+# Exclude columns from the data.table (per name)
+dt[, !c("col1","col2")]
+
+# Exclude columns from the data.table (per ID)
+DT[!2:4]
 ```
 
 
 
 
 
-
-
-## Subset rows using i
-
-
-
-(see also: [data.table vs. dplyr](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) )
 
 ## fcase / fifelse
 
@@ -98,11 +115,7 @@ airquality <-
 )]
 ```
 
-## Manipulate colums with j
 
-`dt[, c(2)]` – extract columns by number or drop columns with "-"
-
-`dt[, .(b,c)]` – extract columns by name
 
 ## Summarize
 
@@ -128,15 +141,7 @@ airquality <-
 
 `setnames(dt, c("a", "b"), c("x","y"))` – rename columns
 
-## Subset columns
 
-`dt[, list(col1)]` or `dt[, .(col1)]` or `dt[, col1]` if output should be a vector instead of a data table
-
-`mydt <- dt[, .(col_new = col_old)]` to select a column and rename it on the fly
-
-`dt[, !c("col1","col2")]`to exclude columns 1 and 2 from the data table
-
-`DT[!2:4]` or `DT[-(2:4)]` to exclude columns 2-4
 
 ## Frequency table
 
