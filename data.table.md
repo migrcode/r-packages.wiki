@@ -190,7 +190,7 @@ airquality <-
                                                 Month + 1,
                                                 Month)]
 ```
-### Chaining
+## Chaining
 
 ```r
 # Chaining horizontally
@@ -203,37 +203,29 @@ dt[ ...
        ]
 ```
 
-
 ## Shift vectors
 
 ```r
-dt <- data.table(mtcars)[,.(mpg, cyl)]
-dt[,mpg_lag1:=shift(mpg, 1)]
-dt[,mpg_forward1:=shift(mpg, 1, type='lead')]
+dt <- data.table(mtcars)[, .(mpg, cyl)]
+dt[, mpg_lag1 := shift(mpg, 1)]
+dt[, mpg_forward1 := shift(mpg, 1, type = 'lead')]
 head(dt)
 ```
-
 (from http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/)
+
 
 # 5. Import and export data
 
 ## Import data
 
-If data are available as comma separated text files (.csv), the `data.table` package is typically the fastest option:
-
 ```r
-library(data.table)
-
-df <- fread(file.csv, sep = ";", dec = ".", data.table = TRUE, showProgress = TRUE)
+df <- data.table::fread(file.csv, sep = ";", dec = ".", data.table = TRUE, showProgress = TRUE)
 ```
+
 ## Export data
 
-My method of choice is fwrite from the `data.table` package.
-
 ```r
-library(data.table)
-
-fwrite(df, mypath, sep = ";", dec = ".", showProgress = TRUE, 
+data.table::fwrite(df, mypath, sep = ";", dec = ".", showProgress = TRUE)
 ```
 
 Many parts were extracted from a [cheat sheet](https://raw.githubusercontent.com/rstudio/cheatsheets/master/datatable.pdf) by Erik Petrovski ([CC BY SA](https://creativecommons.org/licenses/by-sa/4.0/), www.petrovski.dk)
