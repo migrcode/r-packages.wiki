@@ -1,4 +1,4 @@
-The following example creates a lagged variable and performs some basic computations.
+In the following example, we create a lagged variable and perform some basic computations.
 
 ```r
 library(data.table)
