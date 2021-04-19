@@ -6,6 +6,10 @@
 * [dplyr](dplyr)
 * [purrr](purrr)
 
+## R applications
+
+* [Lagged variables with data.table](Lagged-variables-with-data.table)
+
 ## Literature
 
 * [Literature](Literature)
@@ -15,7 +19,7 @@
 
 * [RStudio](RStudio)
 
-## Special topics
+## General R topics
 
 * [Logging in R](Logging-in-R)
 * [Read a file from the most recent folder in a directory](Read-a-file-from-the-most-recent-folder-in-a-directory)
