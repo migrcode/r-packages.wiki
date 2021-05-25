@@ -21,6 +21,7 @@
 
 ## General R topics
 
+* [Using Environments in R](Using-Environments-in-R)
 * [Logging in R](Logging-in-R)
 * [Read a file from the most recent folder in a directory](Read-a-file-from-the-most-recent-folder-in-a-directory)
 * [Perfect script layout](Perfect-script-layout)
