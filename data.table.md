@@ -250,6 +250,22 @@ head(dt)
 ```
 (from http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/)
 
+## Copy data.table
+
+If you want to create a `copy`, then you have to explicitly mention it using `copy` command.
+
+```r
+DT <- data.table(x = 1:5, y= 6:10)
+# assign DT2 to DT
+DT2 <- DT # assign by reference, no copy taken.
+DT2[, z := 11:15]
+# DT will also have the z column
+
+DT2 <- copy(DT) # copied content to DT2
+DT2[, z := 11:15] # only DT2 is affected
+```
+
+from https://stackoverflow.com/questions/15913417/why-does-data-table-update-namesdt-by-reference-even-if-i-assign-to-another-v
 
 # 5. Import and export data
 
