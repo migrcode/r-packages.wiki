@@ -265,7 +265,7 @@ DT2 <- copy(DT) # copied content to DT2
 DT2[, z := 11:15] # only DT2 is affected
 ```
 
-from https://stackoverflow.com/questions/15913417/why-does-data-table-update-namesdt-by-reference-even-if-i-assign-to-another-v
+(from https://stackoverflow.com/questions/15913417/why-does-data-table-update-namesdt-by-reference-even-if-i-assign-to-another-v)
 
 # 5. Import and export data
 
