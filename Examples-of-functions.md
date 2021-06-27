@@ -1,3 +1,5 @@
+### Basic calculations
+
 ```r
 foo <- function(x,y) {
     z <- x + y
