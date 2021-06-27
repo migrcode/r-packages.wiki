@@ -169,6 +169,11 @@ merge(X, Y, all.y = TRUE)
 merge(X, Y, all = TRUE)
 ```
 
+```r
+# Merge but exclude specific columns from y
+merge(x, y[, !c("id")], by = "group", all.x = TRUE)
+```
+
 ## fcase / fifelse
 
 ```r
