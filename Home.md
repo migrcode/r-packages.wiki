@@ -11,6 +11,7 @@
 * [Lagged variables with data.table](Lagged-variables-with-data.table)
 * [Basic lookup table](Basic-lookup-table)
 * [Examples of functions](Examples-of-functions)
+* [Using environments](Using-environments)
 
 ## Literature
 
