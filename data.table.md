@@ -197,6 +197,18 @@ airquality <-
                                                 Month + 1,
                                                 Month)]
 ```
+## Reshaping a data table
+
+From wide to long
+```r
+dt <- melt(data,
+          id.vars = c("col1", "col2"),
+          measure.vars = c("col3", "col4"),
+          variable.name = "mycol1",
+          value.name = "mycol2")
+```
+
+
 ## Chaining
 
 ```r
