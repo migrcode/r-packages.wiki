@@ -11,7 +11,7 @@ purrr::map(mylist, function(x) x + 1)
 Or, even shorter when using the syntax of the `purrr` package:
 
 ```R
-purrr::map(l_doub, ~.x + 1)
+purrr::map(mylist, ~.x + 1)
 ```
 
 
