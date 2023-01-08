@@ -21,6 +21,7 @@ function(.x) {
 }
 ```
 
+Note that we used the `map` function of the `purrr` package to apply a function to each element of a list. 
 
 # Special topics
 
