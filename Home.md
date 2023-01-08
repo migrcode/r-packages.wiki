@@ -4,3 +4,8 @@
 
 
 # R Packages
+
+* [[data.table]] 
+* [[dpylr]] 
+* [[lubridate]] 
+* [[purrr]]
