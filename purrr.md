@@ -1,6 +1,8 @@
 # The purrr package
 
-## Anonymous function
+## Basic functions
+
+### Anonymous function
 
 You will often need an anonymous function when using the purrr package. An anonymous function is a function that is created and used, but never assigned to a variable. It takes the following form in base R:
 
@@ -20,8 +22,25 @@ function(.x) {
   .x + 1
 }
 ```
-
 Note that we used the `map` function of the `purrr` package to apply a function to each element of a list. 
+
+## purrr:map
+
+You can use `purrr::map``` to apply a function to each element of a list. 
+
+As an example:
+```R
+map(c(2, 4, 16), sqrt)
+```
+
+
+
+
+
+
+
+
+
 
 # Special topics
 
