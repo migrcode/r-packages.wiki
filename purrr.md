@@ -2,10 +2,16 @@
 
 ## Anonymous function
 
-You will often need an anonymous function when using the purrr package. An anonymous function is a function that is created and used, but never assigned to a variable. It takes the following form:
+You will often need an anonymous function when using the purrr package. An anonymous function is a function that is created and used, but never assigned to a variable. It takes the following form in base R:
 
 ```R
-map(mylist, function(x) x + 1)
+purrr::map(mylist, function(x) x + 1)
+```
+
+Or, even shorter in the `purrr` version:
+
+```R
+purrr::map(l_doub, ~.x + 1)
 ```
 
 
