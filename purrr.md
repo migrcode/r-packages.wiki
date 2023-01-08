@@ -14,6 +14,12 @@ Or, even shorter when using the syntax of the `purrr` package:
 purrr::map(mylist, ~.x + 1)
 ```
 
+The function would look like:
+```R
+function(.x) {
+  .x + 1
+}
+```
 
 
 # Special topics
