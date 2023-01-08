@@ -16,3 +16,5 @@ If you assign names to the elements in your list, you can extract the elements b
 list2 <- list(numbers = 1:10, logicals = c(TRUE, FALSE), text = "Hello")
 list2$numbers
 ```
+
+Another way of extracting elements from the list would be to specifically refer to them by name. By using `list2[["text"]]`, you will get 'Hello'.
