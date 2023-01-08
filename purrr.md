@@ -1,11 +1,11 @@
-## Applying function to all columns in a list of data frames
+# Applying function to all columns in a list of data frames
 
 `purrr::map(mylist, ~as.character(.$mpg))`
 
 `purrr::map(mylist, ~mean(.$mpg))`
 
 
-### Applications of keep, discard and compact
+## Applications of keep, discard and compact
 
 ```r
 mylist <- list(a = 1, b = 2, c = 3)
