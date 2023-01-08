@@ -18,3 +18,5 @@ list2$numbers
 ```
 
 Another way of extracting elements from the list would be to specifically refer to them by name. By using `list2[["text"]]`, you will get 'Hello'.
+
+There is a great analogy by Hadley Wickham that uses a pepper shaker to explain lists: https://r4ds.had.co.nz/vectors.html#lists-of-condiments
