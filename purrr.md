@@ -1,4 +1,18 @@
-# Applying function to all columns in a list of data frames
+# The purrr package
+
+## Anonymous function
+
+You will often need an anonymous function when using the purrr package. An anonymous function is a function that is created and used, but never assigned to a variable. It takes the following form:
+
+```R
+map(mylist, function(x) x + 1)
+```
+
+
+
+# Special topics
+
+## Applying function to all columns in a list of data frames
 
 `purrr::map(mylist, ~as.character(.$mpg))`
 
@@ -22,7 +36,7 @@ compact(mylist)
 mylist <- list(a = 1, b = 2, c = NA_integer_, d = list(1,2,3), e = list(2,3))
 discard(mylist, grepl(1, mylist))
 ```
-# Applications of cross2
+## Applications of cross2
 
 ```r
 # All combinations of .x and .y
