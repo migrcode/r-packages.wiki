@@ -8,7 +8,7 @@ You will often need an anonymous function when using the purrr package. An anony
 purrr::map(mylist, function(x) x + 1)
 ```
 
-Or, even shorter in the `purrr` version:
+Or, even shorter when using the syntax of the `purrr` package:
 
 ```R
 purrr::map(l_doub, ~.x + 1)
