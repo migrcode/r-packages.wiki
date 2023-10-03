@@ -106,8 +106,12 @@ dt[x < 2, x := 0L]
 # Convert the type of a column
 dt[, b := as.integer(b)]
 
-# Rename collumns
+# Rename columns
 setnames(dt, c("a", "b"), c("x","y"))
+
+# All column names to lowercase
+setnames(data, tolower(names(data)))
+
 ```
 
 ## Compute or do in `j`
