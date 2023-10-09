@@ -153,6 +153,13 @@ dt[, .N, by = x]
 # and add a column for that
 dt[, x := .N, by = y][]
 
+# Group and provide all cols in the output except some defined ones
+dt <- data.table(country = c("AT", "DE", "CH", "AT", "DE", "CH"), 
+                 name = c("Alice", "Bob", "Carol", "Linda", "James", "Lara"), 
+                 age = c(25, 30, 35, 29, 33, 16))
+
+dt[, .(m_age = mean(age)), by = c(names(dt)[!names(dt) %in% c("age", "name")])]
+
 ```
 
 # 3. Advanced Operations
