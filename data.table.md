@@ -52,6 +52,9 @@ DT["a", on="x"]
 # Fast %in% for characters
 DT[V4 %chin% c("A", "C")]
 
+# Not in (since v15.0)
+DT[a %notin% c("A", "C")]
+
 # Regular expressions (regex)
 DT[V4 %like% "^B"]
 
@@ -68,7 +71,7 @@ uniqueN(dt, by = c("a", "b"))
 # Sort dt first by x in asc order, then by y in desc order
 dt[order(x, -y)]
 
-(Operators: `%in%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
+(Operators: `%in%`, `%notin%`, `%like%`, `%between%`, `|`, `%`, `is.na()` ...)
 ```
 
 ## Manipulate colums with `j`
