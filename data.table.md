@@ -273,6 +273,8 @@ setorder(dt, a, -b)
 
 # Rearranging the columns of a data.table
 setcolorder(dt, c("C", "A", "B"))
+setcolorder(dt, "C", before = 1)
+setcolorder(dt, "C", after = ncol(dt)) # to last col
 ```
 
 ## Shift vectors
