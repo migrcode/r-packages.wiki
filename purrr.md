@@ -64,16 +64,7 @@ Instead of returning a list, you might want to return an atomic vector. You can 
 map_int(c(2, 4, 16), function(x) x + 1L)
 ```
 
-# Special topics
-
-## Applying function to all columns in a list of data frames
-
-`purrr::map(mylist, ~as.character(.$mpg))`
-
-`purrr::map(mylist, ~mean(.$mpg))`
-
-
-## Applications of keep, discard and compact
+# Applications of keep, discard and compact
 
 In purrr, keep() and discard() are functions used to filter elements from a list or vector based on a logical condition. They allow you to selectively retain or remove elements that satisfy a particular criterion. Here's how they work:
 
@@ -113,8 +104,15 @@ discard() removes elements from a list or vector that satisfy a specified logica
 It returns a new list or vector containing only those elements for which the condition is FALSE.
 
 ```r
-mylist <- list(a = 1, b = 2, c = NA_integer_, d = list(1,2,3), e = list(2,3))
-discard(mylist, grepl(1, mylist))
+library(purrr)
+
+# List of numbers
+numbers <- list(1, 2, 3, 4, 5)
+
+# Discard odd numbers
+even_numbers <- discard(numbers, function(x) x %% 2 != 0)
+
+print(even_numbers)
 ```
 ## Applications of cross2
 
@@ -125,6 +123,15 @@ list2 <- list(c = "Lars", d = "Heide")
 list3 <- list(a = "Mike", b = "Jenny", c = "Lars", d = "Heide")
 cross2(list1, list2)
 ```
+
+# Special topics
+
+## Applying function to all columns in a list of data frames
+
+`purrr::map(mylist, ~as.character(.$mpg))`
+
+`purrr::map(mylist, ~mean(.$mpg))`
+
 
 ## Read multiple files into a list of data.tables
 
