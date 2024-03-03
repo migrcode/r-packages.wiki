@@ -34,6 +34,14 @@ map(c(2, 4, 16), sqrt) # take the square root of 2, 4 and 16
 map(c(2, 4, 16), function(x) x + 1) # add 1 to each number in the list
 ```
 
+## purrr::reduce
+
+This function iteratively applies a binary function to elements of a vector, accumulating a result.
+
+```R
+reduce(c(1, 2, 3, 4, 5), `+`)
+```
+
 ## purrr::map_chr(), purrr::map_int(), purrr::map_dbl()
 
 Instead of returning a list, you might want to return an atomic vector. You can use specific functions designed for that purpose:
