@@ -64,7 +64,7 @@ Instead of returning a list, you might want to return an atomic vector. You can 
 map_int(c(2, 4, 16), function(x) x + 1L)
 ```
 
-# Applications of keep, discard and compact
+## purrr::keep(), purrr::discard(), purrr::compact()
 
 In purrr, keep() and discard() are functions used to filter elements from a list or vector based on a logical condition. They allow you to selectively retain or remove elements that satisfy a particular criterion. Here's how they work:
 
