@@ -1,6 +1,16 @@
-# The purrr package
+# Standard functions
 
-## Basic functions
+## purrr::map
+
+### Functionality
+
+You can use `purrr::map` to apply a function to each element of a list or vector.
+
+Examples
+```R
+map(c(2, 4, 16), sqrt) # take the square root of 2, 4 and 16
+map(c(2, 4, 16), function(x) x + 1) # add 1 to each number in the list
+```
 
 ### Anonymous function
 
@@ -23,16 +33,6 @@ function(.x) {
 }
 ```
 Note that we used the `map` function of the `purrr` package to apply a function to each element of a list. 
-
-## purrr::map
-
-You can use `purrr::map` to apply a function to each element of a list or vector.
-
-Examples
-```R
-map(c(2, 4, 16), sqrt) # take the square root of 2, 4 and 16
-map(c(2, 4, 16), function(x) x + 1) # add 1 to each number in the list
-```
 
 ## purrr::reduce
 
