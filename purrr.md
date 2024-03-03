@@ -114,7 +114,9 @@ even_numbers <- discard(numbers, function(x) x %% 2 != 0)
 
 print(even_numbers)
 ```
-## Applications of cross2
+## purrr::cross2()
+
+In purrr, the cross2() function is used to create a cross-product of two vectors or lists, applying a specified function to each pair of elements.
 
 ```r
 # All combinations of .x and .y
@@ -123,7 +125,18 @@ list2 <- list(c = "Lars", d = "Heide")
 list3 <- list(a = "Mike", b = "Jenny", c = "Lars", d = "Heide")
 cross2(list1, list2)
 ```
+```r
+library(purrr)
 
+# Define two vectors
+vector1 <- c(1, 2, 3)
+vector2 <- c(4, 5, 6)
+
+# Create a cross-product and calculate the sum of each pair
+crossed_sum <- cross2(vector1, vector2, `+`)
+
+print(crossed_sum)
+```
 # Special topics
 
 ## Applying function to all columns in a list of data frames
