@@ -26,7 +26,7 @@ Note that we used the `map` function of the `purrr` package to apply a function 
 
 ## purrr::map
 
-You can use `purrr::map` to apply a function to each element of a list. 
+You can use `purrr::map` to apply a function to each element of a list or vector.
 
 Examples
 ```R
