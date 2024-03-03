@@ -42,6 +42,20 @@ This function iteratively applies a binary function to elements of a vector, acc
 reduce(c(1, 2, 3, 4, 5), `+`)
 ```
 
+## purrr::map2
+
+This function applies a binary function to corresponding elements of two lists or vectors.
+
+```R
+# Create two vectors
+vector1 <- c(1, 2, 3)
+vector2 <- c(4, 5, 6)
+
+# Add corresponding elements using map2()
+summed_values <- map2(vector1, vector2, `+`)
+print(summed_values)
+```
+
 ## purrr::map_chr(), purrr::map_int(), purrr::map_dbl()
 
 Instead of returning a list, you might want to return an atomic vector. You can use specific functions designed for that purpose:
@@ -49,13 +63,6 @@ Instead of returning a list, you might want to return an atomic vector. You can 
 ```R
 map_int(c(2, 4, 16), function(x) x + 1L)
 ```
-
-
-
-
-
-
-
 
 # Special topics
 
