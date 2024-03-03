@@ -99,3 +99,14 @@ list2 <- list(c = "Lars", d = "Heide")
 list3 <- list(a = "Mike", b = "Jenny", c = "Lars", d = "Heide")
 cross2(list1, list2)
 ```
+
+## Read multiple files into a list of data.tables
+
+```r
+library(data.table)
+library(purrr)
+
+file_paths <- c("file1.csv", "file2.csv", "file3.csv")
+data_tables <- map(file_paths, fread)
+```
+
