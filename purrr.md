@@ -75,16 +75,42 @@ map_int(c(2, 4, 16), function(x) x + 1L)
 
 ## Applications of keep, discard and compact
 
-```r
-mylist <- list(a = 1, b = 2, c = 3)
-keep(mylist, function(x) x == 1) # version 1
-keep(mylist, ~ .x == 1) # version 2
-```
+In purrr, keep() and discard() are functions used to filter elements from a list or vector based on a logical condition. They allow you to selectively retain or remove elements that satisfy a particular criterion. Here's how they work:
+
+### keep
+keep() retains elements from a list or vector that satisfy a specified logical condition. It returns a new list or vector containing only those elements for which the condition is TRUE.
 
 ```r
-mylist <- list(a = 1, b = 2, c = NA_integer_, d = NULL, e = 0, f = integer(0))
-compact(mylist)
+library(purrr)
+
+# List of numbers
+numbers <- list(1, 2, 3, 4, 5)
+
+# Keep even numbers
+even_numbers <- keep(numbers, function(x) x %% 2 == 0)
+
+print(even_numbers)
 ```
+
+### compact
+compact() removes NULL elements from a list.
+It returns a new list with all NULL elements removed, preserving the order of non-NULL elements.
+
+```r
+library(purrr)
+
+# List with NULL elements
+list_with_nulls <- list(1, NULL, 3, NULL, 5)
+
+# Remove NULL elements
+compact_list <- compact(list_with_nulls)
+
+print(compact_list)
+```
+
+### discard
+discard() removes elements from a list or vector that satisfy a specified logical condition.
+It returns a new list or vector containing only those elements for which the condition is FALSE.
 
 ```r
 mylist <- list(a = 1, b = 2, c = NA_integer_, d = list(1,2,3), e = list(2,3))
