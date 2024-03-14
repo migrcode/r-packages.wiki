@@ -147,3 +147,9 @@ wb_set_properties(
    wb_add_data(x = mtcars) %>%
    wb_add_sparklines(sparklines = sl)
 ```
+
+### Remove grid lines 
+
+```r
+wb$set_grid_lines(1, show = FALSE)
+```
