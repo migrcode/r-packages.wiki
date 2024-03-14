@@ -151,5 +151,20 @@ wb_set_properties(
 ### Remove grid lines 
 
 ```r
-wb$set_grid_lines(1, show = FALSE)
+wb$set_grid_lines("Sheet 2", show = FALSE)
+```
+
+### Convert Excel column to integer
+
+```r
+col2int(x)
+```
+
+### Options
+
+```r
+options("openxlsx2.dateFormat" = "dd/mm/yyyy")
+options("openxlsx2.borderStyle" = "thin")
+options("openxlsx2.accountingFormat" = 4)
+options("openxlsx2.currencyFormat" = 4)
 ```
