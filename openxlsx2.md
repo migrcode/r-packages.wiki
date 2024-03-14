@@ -1,0 +1,38 @@
+## Create an .xlsx file based on a template
+
+```r
+# Libraries
+library(openxlsx2)
+library(data.table)
+
+# Sample data
+data <- setDT(copy(airquality))
+
+# Definitions
+sheet_1_name = "mysheet"
+sheet_1_start_row = 3
+
+# wb_load() reads an existing Excel file
+wb <- wb_load(r"(path_input.xlsx)")
+
+# Write data.table to the sheet (wb, sheet name, data.table)
+wb <- 
+  wb_add_data_table(wb, 
+                    sheet = sheet_1_name, 
+                    x = data,
+                    start_row = 3,
+                    start_col = 1,
+                    table_style = "TableStyleLight9")
+
+wb <- 
+  wb_add_font(wb, 
+              sheet = sheet_1_name, 
+              dims = wb_dims(rows = 3:(nrow(data)+sheet_1_start_row), cols = 1:ncol(data)),
+              name = "Consolas", size = 11)  # Set desired font properties
+
+# Save the workbook as an Excel file
+wb_save(wb, r"(path_output.xlsx)")
+
+# Open the temp workbook
+wb_open(wb)
+```
