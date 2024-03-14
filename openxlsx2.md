@@ -48,4 +48,10 @@ wb_open(wb)
 ```r
 wb <- wb_add_comment(wb, sheet = "mysheet", dims = wb_dims(rows = 2, cols = 2), comment = "hello world!")
 ```
+### Add threaded comment
+
+```r
+wb <- wb_add_thread(wb, sheet = "mysheet", dims = wb_dims(rows = 2, cols = 3), person_id = "john", comment = "hello world!")
+```
+
 
