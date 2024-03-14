@@ -1,4 +1,4 @@
-## Create an .xlsx file based on a template
+## Example: Create an .xlsx file based on a template
 
 * An .xlsx file is created based on a template file
 * A custom font is used for the precise size of the data.table
@@ -40,3 +40,12 @@ wb_save(wb, r"(path_output.xlsx)")
 # Open the temp workbook
 wb_open(wb)
 ```
+
+## Components
+
+### Add comment
+
+```r
+wb <- wb_add_comment(wb, sheet = "mysheet", dims = wb_dims(rows = 2, cols = 2), comment = "hello world!")
+```
+
