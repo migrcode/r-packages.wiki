@@ -3,6 +3,7 @@
 * An .xlsx file is created based on a template file
 * A custom font is used for the precise size of the data.table
 * The workbook is saved to a local path and opened for inspection
+* Set auto column widths
 
 ```r
 # Libraries
@@ -34,6 +35,14 @@ wb <-
               dims = wb_dims(rows = 3:(nrow(data)+sheet_1_start_row), cols = 1:ncol(data)),
               name = "Consolas", size = 11)  # Set desired font properties
 
+wb <- wb_set_col_widths(
+  wb,
+  sheet = sheet_1_name,
+  cols = 1:ncol(data),
+  widths = "auto",
+  hidden = FALSE
+)
+
 # Save the workbook as an Excel file
 wb_save(wb, r"(path_output.xlsx)")
 
@@ -53,5 +62,25 @@ wb <- wb_add_comment(wb, sheet = "mysheet", dims = wb_dims(rows = 2, cols = 2), 
 ```r
 wb <- wb_add_thread(wb, sheet = "mysheet", dims = wb_dims(rows = 2, cols = 3), person_id = "john", comment = "hello world!")
 ```
+### Set col widths
 
+```r
+wb <- wb_set_col_widths(
+  wb,
+  sheet = "mysheet",
+  cols = 1:10,
+  widths = "auto",
+  hidden = FALSE
+)
+```
+
+```r
+wb <- wb_set_col_widths(
+  wb,
+  sheet = "mysheet",
+  cols = c(1,2,3),
+  widths = c(8,7,6),
+  hidden = FALSE
+)
+```
 
