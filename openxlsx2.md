@@ -83,4 +83,17 @@ wb <- wb_set_col_widths(
   hidden = FALSE
 )
 ```
+### Add a pivot table
 
+```r
+# Specify the data using wb_Data(), here from an existing sheet where data start in row 3
+df <- wb_data(wb, sheet = "mysheet", dims = wb_dims(rows = 3:(nrow(data)+sheet_1_start_row), cols = 1:ncol(data)))
+
+# Create the pivot table
+wb <- 
+  wb_add_pivot_table(wb,
+                     df,
+                     dims = "A3",
+                     filter = "Month", rows = "Day", cols = "Temp", data = "Wind"
+                     )
+```
