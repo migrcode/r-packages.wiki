@@ -117,7 +117,7 @@ wb <- wb %>%
 wb_open(wb)
 ```
 
-## Modify properties
+### Modify properties
 
 ```r
 wb$set_properties(title = "my title")
