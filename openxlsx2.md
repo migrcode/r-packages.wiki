@@ -1,5 +1,9 @@
 ## Create an .xlsx file based on a template
 
+* An .xlsx file is created based on a template file
+* A custom font is used for the precise size of the data.table
+* The workbook is saved to a local path and opened for inspection
+
 ```r
 # Libraries
 library(openxlsx2)
