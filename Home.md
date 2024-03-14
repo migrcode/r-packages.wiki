@@ -11,3 +11,4 @@
 * [[dpylr]] 
 * [[lubridate]] 
 * [[purrr]]
+* [[openxlsx2]]
