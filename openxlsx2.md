@@ -54,6 +54,23 @@ wb_save(wb, r"(path_output.xlsx)")
 wb_open(wb)
 ```
 
+## Read xlsx file
+
+### Basic import
+
+```r
+wb_to_df(xlsxFile, 
+         sheet = 1, 
+         detect_dates = TRUE, 
+         dims = wb_dims(rows = 2:5, cols = 1:3), 
+         skip_empty_rows = TRUE, 
+         skip_empty_cols = TRUE,
+         start_row = 5,
+         )
+```
+
+
+
 ## Components
 
 ### Add comment
