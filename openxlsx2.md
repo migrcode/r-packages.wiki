@@ -116,3 +116,23 @@ wb <- wb %>%
 # Open the temp workbook
 wb_open(wb)
 ```
+
+## Modify properties
+
+```r
+wb$set_properties(title = "my title")
+
+wb_set_properties(
+  wb,
+  creator = NULL,
+  title = NULL,
+  subject = NULL,
+  category = NULL,
+  datetime_created = [Sys.time](https://rdrr.io/r/base/Sys.time.html)(),
+  modifier = NULL,
+  keywords = NULL,
+  comments = NULL,
+  manager = NULL,
+  company = NULL
+)
+```
