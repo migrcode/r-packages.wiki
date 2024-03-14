@@ -122,6 +122,7 @@ wb_open(wb)
 ```r
 wb$set_properties(title = "my title")
 
+# Available options:
 wb_set_properties(
   wb,
   creator = NULL,
@@ -135,4 +136,14 @@ wb_set_properties(
   manager = NULL,
   company = NULL
 )
+```
+
+### Create sparklines
+
+```r
+ sl <- create_sparklines("Sheet 1", dims = "A3:K3", sqref = "L3")
+ wb <- wb_workbook() %>%
+   wb_add_worksheet() %>%
+   wb_add_data(x = mtcars) %>%
+   wb_add_sparklines(sparklines = sl)
 ```
