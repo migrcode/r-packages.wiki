@@ -1,3 +1,7 @@
+## Resources
+
+* https://janmarvin.github.io/ox2-book/ (book, wip)
+
 ## Example: Create an .xlsx file based on a template
 
 * An .xlsx file is created based on a template file
