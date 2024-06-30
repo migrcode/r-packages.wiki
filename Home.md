@@ -13,3 +13,4 @@
 * [[purrr]]
 * [[openxlsx2]]
 * [[ggpubr]]
+* [[cli]]
