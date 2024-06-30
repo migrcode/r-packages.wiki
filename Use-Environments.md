@@ -3,6 +3,8 @@
 Create a dedicated environment to store your data tables. By this, you remove clutter in the global environment.
 
 ```r
+library(data.table)
+
 generate_data_table <- function() {
     # Generate a data.table
     data <- data.table(a = 1:10, b = 11:20)
