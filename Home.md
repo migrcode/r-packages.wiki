@@ -4,6 +4,7 @@
 * [[File manipulation]] with base R
 * [[Write path as raw string constant]] to avoid escaping (> R 4.0.0)
 * [[tryCatch]] for exception handling
+* [Deep R Programming](https://deepr.gagolewski.com/) excellent advanced R programming manual
 
 
 # R Packages
