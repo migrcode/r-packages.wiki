@@ -9,8 +9,8 @@
 
 * [[data.table]] 
 * [[dpylr]] 
-* [[lubridate]] 
+* [[lubridate]] date functions
 * [[purrr]]
-* [[openxlsx2]]
-* [[ggpubr]]
-* [[cli]]
+* [[openxlsx2]] improved version of openxlsx
+* [[ggpubr]] publication ready plots
+* [[cli]] command line interface
