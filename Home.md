@@ -17,3 +17,4 @@
 * [[openxlsx2]] improved version of openxlsx
 * [[ggpubr]] publication ready plots
 * [[cli]] command line interface
+* [[pbapply]]
