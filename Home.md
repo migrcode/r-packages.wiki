@@ -6,6 +6,7 @@
 * [[tryCatch]] for exception handling
 * [Deep R Programming](https://deepr.gagolewski.com/) excellent advanced R programming manual
 * [[Use Environments]]
+* [[Read .csv files and use Map to add a source column]]
 
 
 # R Packages
