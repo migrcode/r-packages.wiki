@@ -14,7 +14,7 @@ all.equal(0.1+0.1+0.1, 0.3)
 
 ## Lists and attributes
 
-`Unlust()` to convert a list to a vector. 
+`unlist()` to convert a list to a vector. 
 
 
 ## Vector indexing
