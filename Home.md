@@ -20,3 +20,4 @@
 * [[ggpubr]] publication ready plots
 * [[cli]] command line interface
 * [[pbapply]]
+* GWalkR - Tableau Style Rstudio https://github.com/Kanaries/GWalkR 
