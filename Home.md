@@ -25,3 +25,4 @@
 # Plots
 
 * [[Vertically stacked time series plot]]
+* [[Multiple time series in a grid]]
