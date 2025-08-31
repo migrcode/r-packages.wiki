@@ -1,5 +1,5 @@
 ## Result:
-![alt](url)
+![alt](https://github.com/migrcode/r-packages/blob/master/06-images/plot_vertically_stacked_time_series.png?raw=true)
 
 ## Code:
 
