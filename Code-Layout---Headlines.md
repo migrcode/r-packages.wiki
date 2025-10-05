@@ -49,3 +49,5 @@ snippet lvl4
 	# ${2:Short description.}
 	########################################
 ```
+
+* Usage: Type lvl1 + TAB to insert a formatted section header.
