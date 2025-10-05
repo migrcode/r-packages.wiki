@@ -9,7 +9,7 @@
 * [[Use Environments]]
 * [[Read .csv files and use Map to add a source column]]
 
-* [[Code Layout / Headlines]] Headlines for your code
+* [[Code Layout Headers]] Headers for your code
 
 
 # R Packages
